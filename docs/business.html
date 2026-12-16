@@ -214,6 +214,89 @@
         padding: 56px 0 42px;
       }
     }
+
+
+    .comparison-wrap {
+      overflow-x: auto;
+      border: 1px solid #d7e6f2;
+      border-radius: 8px;
+      background: #ffffff;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    .comparison-table {
+      width: 100%;
+      min-width: 760px;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 15px 18px;
+      border-bottom: 1px solid #d7e6f2;
+      vertical-align: top;
+    }
+
+    .comparison-table thead th {
+      background: #f3f9ff;
+      color: #1463ff;
+    }
+
+    .comparison-table tbody th {
+      color: #101827;
+      width: 19%;
+    }
+
+    .comparison-table tbody tr:last-child th,
+    .comparison-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .plan-list {
+      margin: 14px 0 0;
+      padding-left: 20px;
+      color: #2f4156;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .plan-list li + li {
+      margin-top: 6px;
+    }
+
+    .planning-note {
+      margin-top: 16px;
+      color: #687789;
+      font-size: 14px !important;
+      line-height: 1.5;
+    }
+
+    .business-page .section.soft {
+      padding-left: max(28px, calc(50vw - 610px));
+      padding-right: max(28px, calc(50vw - 610px));
+    }
+
+    .budget-table {
+      min-width: 440px;
+    }
+
+    .budget-table tbody th {
+      width: 70%;
+    }
+
+    @media (max-width: 900px) {
+      .business-page .comparison-table {
+        font-size: 14px;
+      }
+      .business-page .comparison-table th,
+      .business-page .comparison-table td {
+        padding: 12px 14px;
+      }
+    }
+
   </style>
 </head>
 
@@ -236,72 +319,76 @@
 </header>
 
 <main class="page business-page">
+  <!-- Market need and public health context -->
   <section class="business-hero">
-    <h1>Business & Impact</h1>
+    <h1>Business &amp; Impact</h1>
 
     <p class="lead">
-      AlzAware is designed as a low-cost digital triage platform that helps older adults, families, clinics, and senior-care organizations recognize when professional cognitive evaluation may be worth considering.
+      AlzAware is a free, web-based cognitive risk reference tool for older adults and their families.
+      Our proposed business model keeps individual assessments free while exploring paid support
+      services for organizations that serve older adults.
     </p>
 
     <div class="impact-stats">
       <div class="stat-panel">
         <strong>7.4M</strong>
-        <p>Americans age 65 and older are estimated to be living with Alzheimer's dementia in 2026.</p>
+        <p>Estimated number of Americans aged 65 and older living with Alzheimer's dementia in 2026.</p>
       </div>
 
       <div class="stat-panel">
         <strong>$409B</strong>
-        <p>Projected U.S. health and long-term care costs for Alzheimer's and other dementias in 2026.</p>
+        <p>Estimated U.S. health and long-term care spending for people with dementia in 2026.</p>
       </div>
 
       <div class="stat-panel">
-        <strong>$1T</strong>
-        <p>Projected annual U.S. dementia-related care costs by 2050 if the burden continues to rise.</p>
+        <strong>2 in 3</strong>
+        <p>Americans who would like guidance on brain health from a healthcare provider.</p>
       </div>
 
       <div class="stat-panel">
-        <strong>19B+</strong>
-        <p>Hours of unpaid caregiving were provided by family and friends in 2025.</p>
+        <strong>14%</strong>
+        <p>Americans who have talked with their doctor about maintaining brain health.</p>
       </div>
     </div>
 
     <p class="source-note">
-      Sources:
-      <a href="https://www.alz.org/alzheimers-dementia/facts-figures">Alzheimer's Association Facts and Figures</a>
-      and
-      <a href="https://www.alz.org/professionals/public-health/public-health-approach">Public Health Approach to Alzheimer's</a>.
+      Source: <a href="https://www.alz.org/alzheimers-dementia/facts-figures">Alzheimer's Association,
+      2026 Alzheimer's Disease Facts and Figures</a>.
     </p>
   </section>
 
+  <!-- Problem and opportunity -->
   <section class="section soft">
     <div class="challenge-opportunity">
       <div class="highlight-card">
         <h3>The challenge</h3>
-          <p>
-              Alzheimer's disease is often recognized after years of subtle cognitive changes . Formal evaluation is
-              important, but requires costly testing.
-          </p>
-          <p>
-              For many families, knowing when to get tested is crucial.
-          </p>
+        <p>
+          People who notice changes in their memory or daily functioning may be unsure how to
+          discuss these concerns with a healthcare professional. Families may also need a simple
+          way to learn about cognitive health and start that conversation.
+        </p>
       </div>
 
       <div class="highlight-card">
         <h3>The opportunity</h3>
         <p>
-            A low-cost digital reference tool can support earlier conversations,
-            help prioritize limited clinical resources,
-            and guide people toward appropriate professional evaluation.
+          AlzAware offers an accessible starting point. By answering questions about demographics
+          and health history, users can see how their model-generated score compares with two
+          reference groups and use the result as a starting point for a conversation with a
+          qualified healthcare professional.
         </p>
       </div>
     </div>
   </section>
 
+  <!-- Existing product and its value -->
   <section class="section">
     <div class="section-head compact">
-      <h2>A simple first step before higher-cost evaluation</h2>
+      <h2>A simple first step for cognitive health awareness</h2>
       <p>
-        AlzAware creates a low-friction triage layer. Users answer simple health and demographic questions, receive a model-based reference score, and see how that score compares with AD and non-AD study samples.
+        AlzAware is designed to complement, not replace, professional evaluation.
+        The current website provides a free questionnaire, a model-based reference score,
+        and a visual comparison with AD and non-AD study samples.
       </p>
     </div>
 
@@ -309,85 +396,250 @@
       <div class="card">
         <div class="icon-mark">1</div>
         <h3>Accessible</h3>
-        <p>Runs through a browser-based assessment and requires no specialized equipment.</p>
+        <p>Individuals can use the assessment through a web browser without special equipment or a paid subscription.</p>
       </div>
 
       <div class="card">
         <div class="icon-mark">2</div>
         <h3>Interpretable</h3>
-        <p>Compares each result with reference score distributions instead of presenting an unsupported diagnosis.</p>
+        <p>Results show the user's position within two reference score distributions rather than claiming to provide a diagnosis.</p>
       </div>
 
       <div class="card">
         <div class="icon-mark">3</div>
         <h3>Scalable</h3>
-        <p>Can support families, clinics, senior-care facilities, and community health programs at very low cost.</p>
+        <p>A pre-trained model runs on a cloud-hosted backend, allowing the same assessment to reach additional users without retraining the model for each request.</p>
       </div>
     </div>
   </section>
 
+  <!-- Target users and initial customers -->
   <section class="section soft sky">
     <div class="section-head compact">
       <h2>Who pays and who benefits</h2>
       <p>
-        The strongest early business path is B2B: serving organizations that already support older adults and need practical tools for cognitive risk awareness.
+        Our initial market is older adults and their families in the United States, reached directly
+        or through community organizations. The Alzheimer's Association estimates that the U.S. population
+        aged 65 and older will grow from approximately 65 million in 2026 to 82 million in 2050.
+        This is the broader population of interest, not a forecast of paying customers.
       </p>
     </div>
 
     <div class="market-grid">
       <div class="market-card">
-        <span class="market-label">Senior care</span>
-        <h3>Resident screening</h3>
+        <span class="market-label">Individual users</span>
+        <h3>Older adults and families</h3>
         <p>
-          Facilities could subscribe per resident or per assessment to support routine cognitive risk check-ins and family communication.
+          Individuals and caregivers can use the public assessment for free.
+          The result may help them prepare questions for a healthcare professional.
         </p>
       </div>
 
       <div class="market-card">
-        <span class="market-label">Clinics</span>
-        <h3>Front-end triage</h3>
+        <span class="market-label">Initial institutional market</span>
+        <h3>Community and senior-care organizations</h3>
         <p>
-          Primary-care clinics could use AlzAware to help identify patients who may need cognitive screening, specialist referral, or closer monitoring.
+          Senior centers, caregiver groups, and senior-care organizations are potential pilot partners
+          and future paying customers for optional staff training, educational materials, and
+          implementation support.
         </p>
       </div>
 
       <div class="market-card">
-        <span class="market-label">Research</span>
-        <h3>Future partnerships</h3>
+        <span class="market-label">Future partnerships</span>
+        <h3>Clinics and research organizations</h3>
         <p>
-          Research groups and clinical-trial teams could use responsible pre-screening and longitudinal tracking to identify people for follow-up studies.
+          After further validation, we would explore partnerships with healthcare and research
+          organizations to study the tool's usefulness. Clinical integration and research services
+          are not part of the current prototype.
         </p>
       </div>
     </div>
+
+    <p class="source-note">
+      Population projections:
+      <a href="https://www.alz.org/alzheimers-dementia/facts-figures">Alzheimer's Association, 2026 Facts and Figures</a>.
+    </p>
   </section>
 
+  <!-- Existing alternatives and differentiation -->
   <section class="section">
-    <div class="split">
+    <div class="section-head compact">
+      <h2>Competitive landscape</h2>
+      <p>
+        Existing cognitive screening tools and professional assessments serve important purposes.
+        AlzAware offers a different starting point: a self-directed health-history questionnaire
+        with a model-based comparison to AD and non-AD reference samples.
+      </p>
+    </div>
+
+    <div class="comparison-wrap" role="region" aria-label="Comparison with existing approaches" tabindex="0">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th scope="col">Feature</th>
+            <th scope="col">AlzAware</th>
+            <th scope="col">Mini-Cog</th>
+            <th scope="col">AD8</th>
+            <th scope="col">Professional evaluation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Approach</th>
+            <td>Health-history questionnaire and machine-learning score</td>
+            <td>Memory recall and clock drawing</td>
+            <td>Questions about changes in cognition, often answered by an informant</td>
+            <td>Medical history, cognitive testing, and other assessments as appropriate</td>
+          </tr>
+          <tr>
+            <th scope="row">Intended use</th>
+            <td>Personal risk awareness and education</td>
+            <td>Brief cognitive screening</td>
+            <td>Screening for cognitive change</td>
+            <td>Clinical assessment and diagnosis when appropriate</td>
+          </tr>
+          <tr>
+            <th scope="row">Reference score comparison</th>
+            <td>AD and non-AD sample distributions</td>
+            <td>Uses its own screening score</td>
+            <td>Uses its own questionnaire score</td>
+            <td>Depends on the assessment used</td>
+          </tr>
+          <tr>
+            <th scope="row">Evidence</th>
+            <td>Model tested on a held-out data split; further independent and clinical validation is needed</td>
+            <td>Existing validation studies</td>
+            <td>Existing validation studies</td>
+            <td>Established clinical assessment approaches</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="source-note">
+      References: <a href="https://mini-cog.com/">Mini-Cog</a>,
+      <a href="https://www.alz.org/professionals/health-systems-clinicians/cognitive-assessment">Alzheimer's Association Cognitive Screening and Assessment</a>,
+      and <a href="https://www.nia.nih.gov/health/health-care-professionals-information/assessing-cognitive-impairment-older-patients">National Institute on Aging</a>.
+    </p>
+  </section>
+
+  <!-- Revenue model: free public tool and proposed paid institutional services -->
+  <section class="section soft">
+    <div class="section-head compact">
+      <h2>Business model</h2>
+      <p>
+        We plan to keep the public assessment free. A future institutional subscription could
+        support website maintenance and provide additional services to organizations without charging
+        individuals for their assessment results.
+      </p>
+    </div>
+
+    <div class="challenge-opportunity">
+      <div class="highlight-card">
+        <h3>Free public assessment</h3>
+        <p>The current website provides:</p>
+        <ul class="plan-list">
+          <li>A browser-based health questionnaire.</li>
+          <li>Model-generated reference scores and comparison charts.</li>
+          <li>Educational explanations of the results.</li>
+        </ul>
+        <p class="planning-note">No subscription is required for individuals.</p>
+      </div>
+
+      <div class="value-card">
+        <h3>Proposed institutional services</h3>
+        <p>Potential paid services for organizations include:</p>
+        <ul class="plan-list">
+          <li>Staff orientation and educational materials.</li>
+          <li>Support for introducing the tool during community health programs.</li>
+          <li>Help with implementation and ongoing technical support.</li>
+        </ul>
+        <p class="planning-note">These services are planned, not currently offered. Pricing and demand would be evaluated during pilot programs.</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top: 26px;">
       <div>
-        <h2>Economic potential</h2>
+        <h3>Proposed basic subscription</h3>
         <p>
-          Dementia care represents a multi-hundred-billion-dollar annual burden in the United States. If a low-cost triage layer helped reduce even 1% of avoidable delays, inefficient navigation, or unnecessary friction against the projected 2026 cost burden, the implied system-level value would be roughly $4 billion.
-        </p>
-        <p>
-          It shows why scalable early-risk triage has meaningful public-health and economic potential.
+          We would test a flat subscription of $49 per organization per month rather than
+          charge per individual. This is an initial pricing assumption, not an established
+          market price or a current subscription offer.
         </p>
       </div>
 
       <div class="value-card">
-        <div class="big-value">$3.6M</div>
-        <h3>Illustrative subscription scenario</h3>
+        <div class="big-value">$5,880</div>
+        <h3>Illustrative annual revenue</h3>
         <p>
-          A $3 per resident per month subscription across 100,000 monitored users would represent about $3.6M in annual recurring revenue.
+          If 10 organizations subscribed at $49 per month for 12 months, annual subscription
+          revenue would total $5,880 before costs.
         </p>
+        <p class="planning-note">This is a hypothetical scenario, not a sales forecast or actual revenue.</p>
       </div>
     </div>
   </section>
 
+  <!-- Operating costs and funding -->
+  <section class="section">
+    <div class="section-head compact">
+      <h2>Operating costs and funding</h2>
+      <p>
+        The website uses a pre-trained model and a cloud-hosted backend.
+        Our initial funding would support hosting, technical maintenance, small-scale prototype
+        testing, and outreach rather than large-scale commercial deployment.
+      </p>
+    </div>
+
+    <div class="split">
+      <div class="comparison-wrap" role="region" aria-label="Illustrative prototype budget" tabindex="0">
+        <table class="comparison-table budget-table">
+          <thead>
+            <tr>
+              <th scope="col">Proposed use of funds</th>
+              <th scope="col">Estimated allocation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Hosting and domain</th><td>$150</td></tr>
+            <tr><th scope="row">Prototype testing and feedback</th><td>$450</td></tr>
+            <tr><th scope="row">Educational materials and outreach</th><td>$200</td></tr>
+            <tr><th scope="row">Maintenance and contingency</th><td>$200</td></tr>
+            <tr><th scope="row">Total</th><td><strong>$1,000</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="value-card">
+        <h3>Initial funding plan</h3>
+        <p>
+          A modest $1,000 prototype budget is proposed for early testing and outreach.
+          We would seek student innovation grants, competition awards if received, and
+          sponsorships from community partners. Additional funding would be needed for
+          more extensive validation or institutional integration.
+        </p>
+        <p class="planning-note">
+          This budget is illustrative, excludes paid staff and formal clinical studies,
+          and will be revised using actual hosting and pilot expenses.
+        </p>
+      </div>
+    </div>
+
+    <p class="source-note">
+      Hosting reference: <a href="https://render.com/hosting/apis">Render API hosting</a>.
+      Actual cloud costs depend on usage and the selected plan.
+    </p>
+  </section>
+
+  <!-- Go-to-market and development roadmap -->
   <section class="section soft">
     <div class="section-head compact">
       <h2>From prototype to pilots</h2>
       <p>
-        The next step is not immediate medical deployment. It is careful validation of usability, interpretation, and responsible follow-up workflows.
+        We plan to introduce AlzAware gradually through the public website, community outreach,
+        and small pilot programs. The priority is to understand user needs before offering
+        paid institutional services.
       </p>
     </div>
 
@@ -397,7 +649,8 @@
         <div>
           <h3>Prototype validation</h3>
           <p>
-            Use the website, assessment page, and demo video to test whether users understand the score, comparison language, and medical disclaimer.
+            Collect feedback on how easily users complete the assessment and understand its
+            reference scores and limitations. Use this feedback to improve the website.
           </p>
         </div>
       </div>
@@ -405,9 +658,11 @@
       <div class="roadmap-step">
         <div class="roadmap-number">2</div>
         <div>
-          <h3>Senior-care and community pilots</h3>
+          <h3>Community pilots</h3>
           <p>
-            Partner with senior-care facilities, caregiver groups, and community health programs to evaluate whether AlzAware improves early conversations and follow-up decisions.
+            Reach out to senior centers, caregiver groups, and community health organizations.
+            Explore free pilot programs and identify what educational or technical support
+            these organizations would find valuable.
           </p>
         </div>
       </div>
@@ -415,13 +670,31 @@
       <div class="roadmap-step">
         <div class="roadmap-number">3</div>
         <div>
-          <h3>Clinic and longitudinal expansion</h3>
+          <h3>Institutional subscriptions</h3>
           <p>
-            Expand into primary-care settings and develop repeat assessments that track changes over time while preserving the boundary between risk awareness and diagnosis.
+            If pilot feedback indicates a need for additional support, test the proposed
+            institutional subscription and adjust its services and price based on demand.
+          </p>
+        </div>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="roadmap-number">4</div>
+        <div>
+          <h3>Future partnerships</h3>
+          <p>
+            Pursue further independent validation, including performance across age and demographic
+            groups, before exploring professional healthcare or research integration.
           </p>
         </div>
       </div>
     </div>
+
+    <p class="planning-note">
+      AlzAware is for education and risk awareness, not diagnosis or treatment.
+      Reference scores cannot establish whether a person has or will develop Alzheimer's disease,
+      and should not be used to rule out the need for professional evaluation.
+    </p>
   </section>
 </main>
 
